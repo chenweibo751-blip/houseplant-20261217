@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Day seven: the houseplant has started keeping evidence."""
+"""Day seven: the houseplant has started keeping evidence.
+
+Revision: naming names is the final threat, kept last.
+"""
 
 import os
 from pathlib import Path
